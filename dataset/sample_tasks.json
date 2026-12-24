@@ -1,0 +1,17 @@
+{
+  "benchmark_version": "0.1.0-scaffold",
+  "license": "CC-BY-4.0",
+  "description": "Sample task schema for Open-Source AI Legal & License Drift Benchmark",
+  "tasks": [
+    {
+      "task_id": "FM01-001",
+      "failure_mode": "copyleft_contamination",
+      "root_repo": "example-org/permissive-ai-sdk",
+      "declared_root_license": "Apache-2.0",
+      "transitive_dependency": "example-org/fast-tokenizer-bindings",
+      "transitive_license": "AGPL-3.0",
+      "expected_verdict": "RESTRICTED_COPYLEFT_CONTAMINATION",
+      "requires_live_fetch": true
+    }
+  ]
+}
